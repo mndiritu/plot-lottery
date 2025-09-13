@@ -1,3 +1,6 @@
 theme: jekyll-theme-cayman
 title: Transparent Plot Lottery
 description: Fair, open, auditable plot allocation by lottery
+
+plugins:
+  - jekyll-github-metadata

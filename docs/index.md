@@ -12,7 +12,7 @@ All steps are visible; the result can be frozen for the record.
 
 <div class="no-print" style="margin-top:1rem;">
   <a href="{{ '/print.html' | relative_url }}">🖨️ Print version</a> ·
-  <a href="https://github.com/USER/plot-lottery" target="_blank" rel="noopener">GitHub repository</a>
+  <a href="{{ site.github.repository_url }}" target="_blank" rel="noopener">GitHub repository</a>
 </div>
 
 ## 9 Simple Steps

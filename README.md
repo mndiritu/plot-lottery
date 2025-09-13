@@ -1,5 +1,5 @@
 # Transparent Plot Lottery (Audit-Ready)  
-[![CI](https://github.com/USER/plot-lottery/actions/workflows/ci.yml/badge.svg)](https://github.com/USER/plot-lottery/actions/workflows/ci.yml)
+[![CI](https://github.com/mndiritu/plot-lottery/actions/workflows/ci.yml/badge.svg)](https://github.com/mndiritu/plot-lottery/actions/workflows/ci.yml)
 
 Open, auditable workflow for allocating land plots by **lottery** (random draw).  
 See the public explainer at **GitHub Pages** (served from `/docs` in this repo).
