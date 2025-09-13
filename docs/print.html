@@ -1,0 +1,33 @@
+---
+layout: default
+title: Print — Transparent Plot Lottery
+---
+<style>
+  /* Compact, printer-friendly layout */
+  .container { max-width: 760px; }
+  h1, h2 { margin-bottom: .4rem; }
+  .meta { color:#555; margin-bottom:1rem; }
+  .steps { counter-reset: step; margin:0; padding:0; list-style:none; }
+  .steps li { counter-increment: step; margin:.6rem 0; }
+  .steps li::before { content: counter(step) ". "; font-weight:700; margin-right:.25rem; }
+</style>
+
+<h1>Transparent Plot Lottery</h1>
+<p class="meta">Fair, transparent, and open allocation of plots by random draw.</p>
+
+<img src="assets/plot-lottery-infographic.png" alt="How the Plot Lottery Works">
+
+<h2>9 Simple Steps</h2>
+<ol class="steps">
+  <li><strong>Agree on the Rules</strong> — Members approve the method before start.</li>
+  <li><strong>Group Members by Entitlement</strong> — 3 acres, 2 acres, 1 acre.</li>
+  <li><strong>Keep Plots in Neutral Order</strong> — Plots remain as surveyed/numbered.</li>
+  <li><strong>Generate Random Numbers</strong> — In Google Sheets for everyone to see.</li>
+  <li><strong>Sort People by Number</strong> — Smallest first; creates a fair queue.</li>
+  <li><strong>Match People to Plots</strong> — Within each size group; no cross-mixing.</li>
+  <li><strong>Show Everything</strong> — Names + numbers, plot lists, sorted order, final matches.</li>
+  <li><strong>Freeze the Draw</strong> — Lock numbers; log a timestamp.</li>
+  <li><strong>Publish & Archive</strong> — Share results and archive the audit log.</li>
+</ol>
+
+<p class="no-print"><button onclick="window.print()">🖨️ Print / Save as PDF</button></p>

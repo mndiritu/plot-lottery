@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+out/
+*.csv
+*.xlsx
+*.json
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
